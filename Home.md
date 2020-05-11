@@ -12,9 +12,11 @@ You’ll need to get a radio, antenna, antenna mount, antenna cable, programming
 * [Recommended Radios](Radios)
 * [Recommended Antennas](Antennas)
 * [Mounts and Cables](Mounts-and-Cables)
-* [GMRS Channel List](GMRS-Channel-List)
 
-## Let's Cover
+# Licensing and Regulations
+* [GMRS Licensing and FCC Regulations](Licensing-and-Regulations)
+* [Ham Licensing and Resources](Ham-Licensing-and-Resources)
 
-* tuning
-* licensing
+## To Do / Let's Cover
+
+* Antenna Tuning

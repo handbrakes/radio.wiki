@@ -1,11 +1,11 @@
 # Antennas
 
 ## Good to Know
-* When buying an antenna, make sure you have the correct cable to connect the antenna to your [radio](Radios):
+* When buying an antenna, make sure you have the correct [cable](Mounts-and-Cables#cables) to connect the antenna to your [radio](Radios):
   * Some cheaper antennas come with a cable
   * Most [GMRS](#midland---gmrs) and [Ham](#ham-radios) radios have an SO-259 antenna connector. The complementary connector on the cable is PL-259. "SO" stands for "socket", "PL" for "plug"
   * [Baofeng](Radios#baofeng) hand held radios use SMA connector to connect their rubber ducky antenna. Get SMA to SO-259 adapter to connect an external antenna to your Baofeng
-* When buying an antenna, make sure you have a suitable antenna mount:
+* When buying an antenna, make sure you have a suitable antenna [mount](Mounts-and-Cables#mounts):
   * Some antennas come with built-in magnetic mount
   * Most mobile GMRS and Ham antennas use NMO mount
 * Antenna gain number, usually expressed in dBi (dB), but sometimes in dBd, indicate the directionality of the antenna:

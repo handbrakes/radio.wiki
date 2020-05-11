@@ -14,7 +14,7 @@
   * 0 dBd = 2.14 dBi (because dBi were not confusing enough, and the life would be boring without dBd)
 
 ## Recommended Antennas
-* [Midland MXTA26](https://www.amazon.com/dp/B084BPXNC5) antenna, gain: 6 dBi, NMO mount
+* [Midland MXTA26](https://www.amazon.com/dp/B084BPXNC5) antenna, gain 6 dBi, NMO mount
 * [Midland MXTA25](https://midlandusa.com/product/micromobile-mxta25-3db-gain-ghost-antenna/) antenna, gain 3 dBi
 * [Browning 450MHz-470MHz UHF](https://www.amazon.com/gp/product/B00IDTJ2EA) antenna, gain: 3 *dBd*, NMO mount
 * [Tram 1170](https://www.amazon.com/dp/B013VQ1DSW) antenna, gain: 4.5 *dBd* with magnetic mount and cable

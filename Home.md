@@ -2,11 +2,11 @@
 
 ## Equipment
 
-[Recommended Radios](Radios)
+* [Recommended Radios](Radios)
+* [Recommended Antennas](Antennas)
 
 ## Let's Cover
 
-* antennas
 * mounting
 * tuning
 * frequencies

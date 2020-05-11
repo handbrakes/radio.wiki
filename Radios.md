@@ -6,7 +6,6 @@ Baofeng is a low cost programmable radio, dual band or tri-band, 5 W or 8 W outp
 * [Baofeng UV-5R](https://www.amazon.com/BaoFeng-UV-5R-Dual-Radio-Black/dp/B007H4VT7A) - Dual band model, older, cheaper
 * [Programming cable](https://www.amazon.com/gp/product/B00CP0I474)
 * [Car power supply](https://www.amazon.com/BTECH-BaoFeng-BL-5-Battery-Eliminator/dp/B00KZ6VGUW) aka Battery Eliminator
-* [SMA to SO-259 cable](https://www.ebay.com/itm/221746986578) to connect to an external antenna. Also available from [Amazon](https://www.amazon.com/DHT-Electronics-Handheld-Antenna-Connectors/dp/B00COW5E3A)
 
 ## Midland - GMRS
 * [Midland MXT115](https://midlandusa.com/product/mxt115-micromobile-2-way-radio/) mobile radio, GMRS only, 15 Watt, comes with a small antenna and a magnetic mount.

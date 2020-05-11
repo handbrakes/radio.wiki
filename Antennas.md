@@ -15,7 +15,7 @@
 
 ## Recommended Antennas
 * [Midland MXTA26](https://www.amazon.com/dp/B084BPXNC5) antenna, gain 6 dBi, NMO mount
-* [Midland MXTA25](https://midlandusa.com/product/micromobile-mxta25-3db-gain-ghost-antenna/) antenna, gain 3 dBi
+* [Midland MXTA25](https://midlandusa.com/product/micromobile-mxta25-3db-gain-ghost-antenna/) antenna, gain 3 dBi, NMO mount
 * [Browning 450MHz-470MHz UHF](https://www.amazon.com/gp/product/B00IDTJ2EA) antenna, gain: 3 *dBd*, NMO mount
 * [Tram 1170](https://www.amazon.com/dp/B013VQ1DSW) antenna, gain: 4.5 *dBd* with magnetic mount and cable
 * [PulseLarsen NMO2/70B Black](https://www.hamradio.com/detail.cfm?pid=H0-000565) antenna, gain (2m / 70 cm): 2.4 / 4.0 dBi, NMO mount. This antenna is highly recommended by hams. Note that it covers 144 MHz (2 m) and 450 MHz (70 cm), and not GMRS (462 MHz), yet it should work reasonably well at that frequency

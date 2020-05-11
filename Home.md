@@ -1,10 +1,13 @@
-Welcome to the radio wiki!
+# Welcome to the Radio Wiki!
 
-Let's cover:
+## Equipment
 
-- recommended radios
-- antennas
-- mounting
-- tuning
-- frequencies
-- licensing
+[Recommended Radios](Radios)
+
+## Let's Cover
+
+* antennas
+* mounting
+* tuning
+* frequencies
+* licensing

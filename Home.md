@@ -4,10 +4,10 @@
 
 * [Recommended Radios](Radios)
 * [Recommended Antennas](Antennas)
+* [Mounts and Cables](Mounts-and-Cables)
 
 ## Let's Cover
 
-* mounting
 * tuning
 * frequencies
 * licensing

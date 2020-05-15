@@ -13,7 +13,10 @@ You’ll need to get a radio, antenna, antenna mount, antenna cable, programming
 * [Recommended Antennas](Antennas)
 * [Mounts and Cables](Mounts-and-Cables)
 
-# Licensing and Regulations
+## Radio Programming
+* [Baofeng Programming](Baofeng-Programming)
+
+## Licensing and Regulations
 * [GMRS Licensing and FCC Regulations](Licensing-and-Regulations)
 * [Ham Licensing and Resources](Ham-Licensing-and-Resources)
 

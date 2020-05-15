@@ -13,6 +13,7 @@ Baofeng is a low cost programmable radio, dual band or tri-band, 5 W or 8 W outp
 
 ## Ham Radios
 * [AnyTone AT-778UV](https://www.amazon.com/AnyTone-AT-778UV-Transceiver-Mobile-Amateur/dp/B071DQPNCW) dual band VHF/UHF radio, 25 Watt (look for 430-490 MHz version). Might need to be [unlocked](https://www.youtube.com/watch?v=OO60tEXfDsk) to transmit on GMRS.
+* [AnyTone AT-588](https://www.buyantenna.com/index.php?route=product%2Fproduct&path=80&product_id=394) UHF 400-490 MHz radio, 45 Watt
 * [BTECH Mobile UV-50X2](https://www.amazon.com/BTECH-Mobile-UV-50X2-Watt-Radio/dp/B06XK83VRV) dual band VHF/UHF radio, 50 Watt.
 * [Midland DBR2500](https://midlandusa.com/product/dbr2500-amateur-dual-band-two-way-radio/) dual band VHF/UHF ham radio. Seems to be a version of AnyTone AT-778UV (see above). Might need to be [unlocked](https://www.youtube.com/watch?v=OO60tEXfDsk) to transmit on GMRS frequencies.
 * [YAESU FTM-7250DR](https://www.hamradio.com/detail.cfm?pid=H0-016116) dual band VHF/UHF radio, 50 Watt. Made by a well respected in ham circles Japanese company. Needs to be [hacked](https://simonthewizard.com/2019/03/19/unlock-yaesu-ftm-7250d/) to transmit on GMRS.

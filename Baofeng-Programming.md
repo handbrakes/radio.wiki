@@ -1,0 +1,6 @@
+# Baofeng Programming
+
+Baofeng radios can be programmed using [CHIRP](https://chirp.danplanet.com/projects/chirp/wiki/Home) software. You'll also will need a [programming cable](https://github.com/handbrakes/radio/wiki/Radios#baofeng). 
+
+Baofeng configuration files that include GMRS frequencies, MURS frequencies, NOAA weather channels, and several OR/NV/CA repeaters are provided [here](https://github.com/handbrakes/radio/tree/master/Baofeng).
+Use the most recent file (Baofeng_UV-5R_20200514.img at the time of writing)
